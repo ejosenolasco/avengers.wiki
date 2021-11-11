@@ -1,3 +1,3 @@
-Welcome to the avengers wiki!
+[Escríbame aquí](Contact)Welcome to the avengers wiki!
 
 Hola mundo.
